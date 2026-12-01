@@ -40,7 +40,7 @@ function App() {
         sequi eos est quasi.
       </p>
       <h1 className="ashish">Hi I am Class CSS</h1>
-      <h1>Developed by Ashis</h1>
+      <h1>Developed by Ashish</h1>
       
     </>
   );
